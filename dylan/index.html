@@ -155,7 +155,7 @@
     <button type="button" class="card card-logo card-logo--dark card--h2" data-sheet="deafening">
       <div class="card-logo__figure"><img src="../assets/Deafening/DeafeningLogo.png" alt="Deafening"></div>
       <div class="card-logo__text">
-        <div class="card__eyebrow" style="color:#0EA5AD">Client project &middot; v2 rebuild<span class="card__eyebrow-line">Last commit Nov 2026</span></div>
+        <div class="card__eyebrow" style="color:#0EA5AD">Client project &middot; shipped<span class="card__eyebrow-line">No longer supported</span></div>
         <div class="card__title">Deafening</div>
         <p class="card__body">QR check-in and package management for a dance academy in Guayaquil, Ecuador.</p>
       </div>
@@ -548,23 +548,22 @@
       </article>
 
       <article class="sheet-doc" data-doc="deafening">
-        <div class="sheet-doc__eyebrow" style="color:#0EA5AD">Client project &middot; v2 rebuild &middot; last commit November 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#0EA5AD">Client project &middot; shipped &middot; no longer supported</div>
         <h1>Deafening</h1>
-        <p class="sheet-doc__lede">The platform that runs Deafening Dance Academy in Guayaquil, Ecuador: sign-up, a level after the trial class, package sales with payment review, and QR check-in at the door.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/deafening-app">Ghigog/deafening-app <span class="repo-link__meta">&middot; private &middot; NestJS + React + PostgreSQL &middot; last commit 18 November 2026</span></a>
+        <p class="sheet-doc__lede">A mobile-first attendance and student-management platform for Deafening Dance Academy in Guayaquil, Ecuador &mdash; QR check-in, package balances and payment review in one app.</p>
+        <a class="repo-link" href="https://github.com/Ghigog/deafening-app">Ghigog/deafening-app <span class="repo-link__meta">&middot; private &middot; Node.js + Express + MongoDB &middot; last commit 28 August 2026</span></a>
 
-        <h2>Rebuilt from the ground up</h2>
-        <p style="margin-bottom:30px">The first version, a Node and MongoDB app, shipped in August. From late October it was rebuilt as a TypeScript monorepo: a NestJS API on PostgreSQL, a responsive React web app, and a shared package of permissions and validation rules both sides use. The old version&rsquo;s tickets are kept as the reference for the academy&rsquo;s business rules.</p>
+        <h2>QR at the door</h2>
+        <p style="margin-bottom:30px">Every student carries a personal QR code. A professor scans it from their phone&rsquo;s browser at check-in, and the system deducts a class from the student&rsquo;s active package automatically, logging who scanned whom and when.</p>
 
-        <div class="feature-grid">
-          <div class="feature-card"><div class="feature-card__title">Everyone at the academy</div><p>Students, administration, the door, professors, collaborators and the director each get their own view, with access profiles the director can edit and an audit log.</p></div>
-          <div class="feature-card"><div class="feature-card__title">The day to day</div><p>A class calendar with substitutes, credits for any class, guardians and consents, grades, announcements, notifications and event sign-up.</p></div>
-          <div class="feature-card"><div class="feature-card__title">Payments, still reviewed</div><p>Students upload their transfer receipt and a person approves it. The app now says which charges each payment went to, and offers a renewal when two classes or fewer are left.</p></div>
-          <div class="feature-card"><div class="feature-card__title">A new student app</div><p>The student portal was rebuilt on a new design, with professors&rsquo; photos, who teaches each class, and pictures for events.</p></div>
-        </div>
+        <h2>A person reviews every payment</h2>
+        <p style="margin-bottom:30px">Payment is still manual: a student uploads a photo of their bank transfer (<em>comprobante</em>), and the purchase sits pending until an admin approves or rejects it &mdash; nothing activates on its own. Automated card processing through Kushki, the Ecuadorian standard, with the deferred-payment plans local banks offer, is an open ticket rather than built.</p>
 
-        <h2>Staging before production</h2>
-        <p style="margin-bottom:0">One Docker command runs the whole app locally with example data. On the server, staging and production run side by side, and production uses exactly the images that were tried on staging, with the real data in a managed database and uploads in object storage.</p>
+        <h2>Built for a studio&rsquo;s Wi-Fi, not a datacenter</h2>
+        <p style="margin-bottom:30px">Login is rate-limited per IP and per email, with counters kept in MongoDB rather than process memory so the limit holds across serverless cold starts &mdash; the detail that matters when every device in the building shares one connection. Package expiry is checked passively, read on the student&rsquo;s own next visit to the app rather than off a schedule, which suits a deployment with no server of its own to run one on.</p>
+
+        <h2>No longer supported</h2>
+        <p style="margin-bottom:0">This first version is no longer supported. The academy&rsquo;s platform has moved on to V2, a separate rebuild.</p>
       </article>
 
     </div>
