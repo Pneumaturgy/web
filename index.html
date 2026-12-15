@@ -65,6 +65,15 @@
 
   <div class="grid">
 
+    <button type="button" class="card card-logo card--w2 card-regulars" data-sheet="regulars">
+      <div class="card-logo__figure"><img src="assets/Regulars/diner-service.jpg" alt="A diner in Regulars mid-service, guests waiting on burgers"></div>
+      <div class="card-logo__text">
+        <div class="card__eyebrow">In development<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
+        <div class="card__title">Regulars</div>
+        <p class="card__body">A restaurant survival game made of wooden toys. Build the kitchen by night, cook for your neighbours by day, and earn the critic&rsquo;s five stars.</p>
+      </div>
+    </button>
+
     <button type="button" class="card card-jove card--w2 card--h2" data-sheet="byjove">
       <img class="card-jove__mark" src="assets/ByJove/ByJoveMark.png" alt="">
       <div class="card__eyebrow">In development<span class="card__eyebrow-line">Last commit Oct 2026</span></div>
@@ -325,6 +334,34 @@
       <button type="button" class="sheet__close" id="sheetClose">Close</button>
     </div>
     <div class="sheet__body" id="sheetBody">
+
+      <article class="sheet-doc" data-doc="regulars">
+        <div class="sheet-doc__eyebrow" style="color:#C2543A">In development &middot; last commit December 2026</div>
+        <h1>Regulars</h1>
+        <p class="sheet-doc__lede">A restaurant survival game with the round-by-round kitchen of a co-op cooking game, the building and people of a life sim, and a tycoon game&rsquo;s obsessive guest tracking. Each night you build the kitchen and write the menu; each day the town comes in to eat.</p>
+        <a class="repo-link" href="https://github.com/Ghigog/Regulars">Ghigog/Regulars <span class="repo-link__meta">&middot; Godot 4 &middot; last commit December 2026</span></a>
+
+        <figure style="margin:0 0 30px">
+          <img src="assets/Regulars/diner-service.jpg" alt="The diner during service" style="width:100%;border-radius:20px;display:block">
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">Day one at the diner: named regulars waiting on burgers while the patty cooks.</figcaption>
+        </figure>
+
+        <div class="dark-callout-lg" style="background:linear-gradient(150deg,#2A1A12,#C2543A)">
+          <p>&ldquo;The game has a theme of analog, wooden toys. It&rsquo;s about simplicity, relaxation, and growth.&rdquo; Peg-doll people, painted wood, and a rubber stamp instead of a fail screen.</p>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-card"><div class="feature-card__title">Nights and days</div><p>At night, buy stations, lay out the kitchen and write the menu. By day, guests read it, order, and wait while you prep, assemble, plate and serve, then write their bill at the till.</p></div>
+          <div class="feature-card"><div class="feature-card__title">Win the critic</div><p>Earn five stars from the critic to win, then stop or keep running the same restaurant. Let reputation hit zero and you close. The town&rsquo;s opinion grades the run from S to F.</p></div>
+          <div class="feature-card"><div class="feature-card__title">Two kitchens</div><p>A diner of burgers, fries and soda, and a seaside place of fish, calamari and white wine, nine ingredients each, every one with its own tool, worth and nightly fee.</p></div>
+          <div class="feature-card"><div class="feature-card__title">Analog, not digital</div><p>Doneness is a dial with a needle, money is a tag on a string, a new day turns a calendar page. No numbers where an object can say it.</p></div>
+        </div>
+
+        <figure style="margin:0">
+          <img src="assets/Regulars/seaside-service.jpg" alt="The seaside restaurant during service" style="width:100%;border-radius:20px;display:block">
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">The seaside theme.</figcaption>
+        </figure>
+      </article>
 
       <article class="sheet-doc" data-doc="geomancy">
         <div class="sheet-doc__eyebrow" style="color:#C97B1F">In development &middot; design doc &middot; since April 2024</div>
@@ -701,7 +738,6 @@ func gather_material(material):
           </div>
         </details>
       </article>
-
 
       <article class="sheet-doc" data-doc="shryn">
         <div class="sheet-doc__eyebrow" style="color:#3E8E5E">In development &middot; design doc &middot; since June 2024</div>

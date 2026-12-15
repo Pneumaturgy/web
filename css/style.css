@@ -1360,3 +1360,12 @@ code {
   .shot-pair { grid-template-columns: 1fr; }
   .substory > summary { font-size: 20px; }
 }
+
+/* Regulars: a wide card whose figure is a full-bleed screenshot rather than a logo. */
+.card-logo[data-sheet="regulars"] .card-logo__figure { padding: 0; background: #F1E4CF; }
+.card-logo[data-sheet="regulars"] .card-logo__figure img { max-width: 100%; width: 100%; height: 100%; object-fit: cover; }
+.card-logo[data-sheet="regulars"] .card__eyebrow { color: #C2543A; }
+.card-logo[data-sheet="dojo"] .card-logo__figure { background: #F1ECE2; }
+.card-logo[data-sheet="dojo"] .card-logo__figure img,
+.card-logo[data-sheet="bethel"] .card-logo__figure img { max-width: min(78%, 150px); }
+.card-logo[data-sheet="bethel"] .card-logo__figure { background: #E3F2FA; }
