@@ -76,7 +76,7 @@
 
     <button type="button" class="card card-jove card--w2 card--h2" data-sheet="byjove">
       <img class="card-jove__mark" src="assets/ByJove/ByJoveMark.png" alt="">
-      <div class="card__eyebrow">In development<span class="card__eyebrow-line">Last commit Oct 2026</span></div>
+      <div class="card__eyebrow">In development &middot; beta<span class="card__eyebrow-line">Last commit Nov 2026</span></div>
       <div>
         <div class="card__title">By Jove</div>
         <p class="card__body">A robot that runs on hydrogen, descending through Jupiter&rsquo;s atmosphere. Run out and your body comes apart.</p>
@@ -478,10 +478,10 @@
       </article>
 
       <article class="sheet-doc" data-doc="byjove" data-videos="assets/ByJove/video">
-        <div class="sheet-doc__eyebrow" style="color:#C97B1F">In development &middot; last commit October 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#C97B1F">In development &middot; beta &middot; last commit November 2026</div>
         <h1>By Jove</h1>
         <p class="sheet-doc__lede">A 3D game set in the atmosphere of Jupiter. You are a robot that runs on hydrogen, descending through procedurally generated levels. Hydrogen is both your fuel and your health, and running out does not fade the screen to black.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/by_jove_godot">Ghigog/by_jove_godot <span class="repo-link__meta">&middot; private &middot; Godot 4 &middot; last commit 3 October 2026</span></a>
+        <a class="repo-link" href="https://github.com/Ghigog/by_jove_godot">Ghigog/by_jove_godot <span class="repo-link__meta">&middot; private &middot; Godot 4 &middot; last commit 30 November 2026</span></a>
 
         <figure style="margin:0 0 30px">
           <img src="assets/ByJove/Skydome.jpg" alt="The Jovian sky as rendered in By Jove" style="width:100%;border-radius:20px;display:block">
@@ -504,11 +504,17 @@
         <h2>New in the levels</h2>
         <p style="margin-bottom:30px">Boaz, a roaming carpenter who jailbroke a terminal, read the hidden logs, and decided the descent is pointless. The Sounding Prober, a launch tube under a hatch that fires a probe you can be hit by. Gap tiles from round three. Glass cable tubes that wander up and down the room and plug into real surfaces, and wind chimes, pots and balloons that lean into a wind that changes every level.</p>
 
-        <h2>Getting ready for a closed beta</h2>
-        <p style="margin-bottom:30px">The main menu reads 0.1.0-beta.1. A build script imports the project, runs the tests, exports for macOS and Windows, checks that no test or dev files shipped, and boots the exported game headless through menu, level and eight seconds of play. A first launch now shows the 1&nbsp;GB NPC model downloading instead of quietly falling back without it, and there are proper Controls &amp; Display settings with key rebinding.</p>
+        <h2>Out to a closed beta</h2>
+        <p style="margin-bottom:30px">0.1.0-beta.1 was tagged in October, and builds now come zipped and ready to send, with the NPC model bundled in every export so the robots talk on a first launch. A build script imports the project, runs the tests, exports for macOS and Windows and boots the exported game through a level before anything ships. The first playtest notes, and fixes for them, landed at the end of November.</p>
 
-        <h2>Performance work, measured</h2>
-        <p style="margin-bottom:0">Optimisation here comes with numbers attached rather than guesses: CSG obelisks baked down to meshes took the scene from 1,785 CSG nodes to 208, and the procedural rig was throttled from 240Hz to 60Hz after physics was measured at 110ms per frame. It is a game in progress rather than a demo.</p>
+        <h2>A new look</h2>
+        <p style="margin-bottom:30px">In November the whole game was restyled to its concept art: sandstone walls and a riad, a UI of rounded brass around clear glass, god rays and a sky set per depth, and a far, fierce sun. Rain now runs through a real liquid network of aqueducts, tanks on arches, a noria water wheel and an alembic, and a storm rides each level&rsquo;s draft and strikes at random.</p>
+
+        <h2>Moving, and the robots who move like you</h2>
+        <p style="margin-bottom:30px">Jumping got coyote time, a jump buffer, air control and three tiers up to a Super Jump, each with its own pose and puff, and slide obstacles to get under. The NPC robots now run the player&rsquo;s own controller on a traversal graph: they walk, jump, crawl, grapple across voids and show off their signature abilities. A new enemy, a red neuron clump, drains your hydrogen with icy wisps and bursts into more of it when you hit its weak spots.</p>
+
+        <h2>Talking, kept in character</h2>
+        <p style="margin-bottom:0">A filter now catches NPC replies that sound like a chatbot, repeat themselves, mention things that aren&rsquo;t in the world or come back broken, and a world glossary keeps them from inventing objects. The terminal wardens reward genuinely new arguments and refuse replies you try to dictate to them.</p>
       </article>
 
       <article class="sheet-doc" data-doc="pornada">

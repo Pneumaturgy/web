@@ -49,7 +49,7 @@
   <div class="grid">
 
     <button type="button" class="card card-light card--w2" data-sheet="formic">
-      <div class="card__eyebrow" style="color:#8A5A24">In development &middot; closed beta<span class="card__eyebrow-line">Last commit Oct 2026</span></div>
+      <div class="card__eyebrow" style="color:#8A5A24">In development &middot; closed beta<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
       <div>
         <div class="card__title">Formic</div>
         <p class="card__body">A Kanban board where agents do the middle. A backlog idea goes in at one end; a merged pull request comes out the other.</p>
@@ -57,7 +57,7 @@
     </button>
 
     <button type="button" class="card card-light" data-sheet="juice">
-      <div class="card__eyebrow" style="color:#F2A93B">In development &middot; closed beta<span class="card__eyebrow-line">Last commit Oct 2026</span></div>
+      <div class="card__eyebrow" style="color:#F2A93B">In development &middot; closed beta<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
       <div>
         <div class="card__title">Juice</div>
         <p class="card__body">An overlay-driven productivity app with liquid shader physics. Swipe it open from anywhere; complete things fast enough and the Thirst Meter fills.</p>
@@ -67,7 +67,7 @@
     <button type="button" class="card card-logo card-logo--dark" data-sheet="fum">
       <div class="card-logo__figure"><img src="../assets/FUM/FUMIcon.svg" alt="F-U-M"></div>
       <div class="card-logo__text">
-        <div class="card__eyebrow" style="color:#FF2E4C">In development<span class="card__eyebrow-line">Last commit Oct 2026</span></div>
+        <div class="card__eyebrow" style="color:#FF2E4C">In development<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
         <div class="card__title">F-U-M</div>
         <p class="card__body">A job-search agent. It finds postings, drafts the application, and waits for you to approve it before anything is sent.</p>
       </div>
@@ -137,7 +137,7 @@
     <button type="button" class="card card-logo card-logo--dark card--h2" data-sheet="navi">
       <div class="card-logo__figure"><img src="../assets/Navi/NaviLogo.png" alt="Navi"></div>
       <div class="card-logo__text">
-        <div class="card__eyebrow" style="color:#9FD8C9">In development<span class="card__eyebrow-line">Last commit Sep 2026</span></div>
+        <div class="card__eyebrow" style="color:#9FD8C9">In development<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
         <div class="card__title">Navi</div>
         <p class="card__body">The fairy from Ocarina of Time, living on your desktop. She answers questions about your screen, and knows when to keep quiet.</p>
       </div>
@@ -155,7 +155,7 @@
     <button type="button" class="card card-logo card-logo--dark card--h2" data-sheet="deafening">
       <div class="card-logo__figure"><img src="../assets/Deafening/DeafeningLogo.png" alt="Deafening"></div>
       <div class="card-logo__text">
-        <div class="card__eyebrow" style="color:#0EA5AD">Client project &middot; shipped<span class="card__eyebrow-line">Last commit Aug 2026</span></div>
+        <div class="card__eyebrow" style="color:#0EA5AD">Client project &middot; v2 rebuild<span class="card__eyebrow-line">Last commit Nov 2026</span></div>
         <div class="card__title">Deafening</div>
         <p class="card__body">QR check-in and package management for a dance academy in Guayaquil, Ecuador.</p>
       </div>
@@ -253,10 +253,10 @@
       </article>
 
       <article class="sheet-doc" data-doc="formic" data-videos="../assets/Formic/video">
-        <div class="sheet-doc__eyebrow" style="color:#8A5A24">Personal &middot; in development &middot; closed beta &middot; last commit October 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#8A5A24">Personal &middot; in development &middot; closed beta &middot; last commit December 2026</div>
         <h1>Formic</h1>
         <p class="sheet-doc__lede">A Kanban board where agents do the middle. A backlog idea goes in; agents write the spec, split it into tickets, write the code, see it through CI and merge it.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/Formic">Ghigog/Formic <span class="repo-link__meta">&middot; Next.js + TypeScript &middot; last commit 2 October 2026</span></a>
+        <a class="repo-link" href="https://github.com/Ghigog/Formic">Ghigog/Formic <span class="repo-link__meta">&middot; Next.js + TypeScript &middot; last commit 9 December 2026</span></a>
 
         <h2>An agent in every column</h2>
         <div class="feature-grid" style="margin-bottom:30px">
@@ -274,15 +274,21 @@
         <h2>A colony on top</h2>
         <p style="margin-bottom:30px">Merged story points level up the colony, with a heat multiplier for merges in quick succession, ants that walk out to running work, and sound. Levels unlock Sentinels &mdash; Tester, QA, SecOps, Performance and others &mdash; that audit the repository and turn what they find into a backlog epic, and Queens: drop one on a card and its prerequisites are queued for it.</p>
 
-        <h2>Already at work</h2>
-        <p style="margin-bottom:0">Started on 21 September, 411 commits in its first twelve days. Formic adds its agent workflow to a repository with one pull request, and Navi, Orison and F-U-M carry it now; Formic also builds itself.</p>
+        <h2>A PM you can talk to</h2>
+        <p style="margin-bottom:30px">Work now starts in a chat with the PM agent on the board. Ask for something, paste a screenshot, and it files the request as a card, answers questions about the work in flight, and says a thing is done only once it has merged. Agents can hand back a mockup, shown in a sandboxed frame in the card&rsquo;s chat, and meetings put the column agents and Sentinels on a call together.</p>
+
+        <h2>Fewer collisions, fewer stalls</h2>
+        <p style="margin-bottom:30px">Tickets that depend on each other build on the open pull request below them instead of waiting, and are rebuilt when it moves. A run that commits nothing for half an hour restarts, then blocks and says why. When a provider&rsquo;s usage limit is hit, every agent on that key shows a grey clock instead of a red warning, and a golden bell, earned at a colony level, rings the work back on a minute after the limit resets. Each card counts the tokens spent in every column.</p>
+
+        <h2>The factory</h2>
+        <p style="margin-bottom:0">The newest view opens over the board: a map of your projects, their agents and stages as buildings on soil, panned with a trackpad or WASD, where a double tap builds and each building shows the prompt it runs, ready to edit. Formic still builds itself, and Navi, Juice, F-U-M, By Jove and DoJo all carry its agent workflow.</p>
       </article>
 
       <article class="sheet-doc" data-doc="juice">
-        <div class="sheet-doc__eyebrow" style="color:#F2A93B">Personal &middot; in development &middot; closed beta &middot; last commit October 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#F2A93B">Personal &middot; in development &middot; closed beta &middot; last commit December 2026</div>
         <h1>Juice</h1>
         <p class="sheet-doc__lede">An overlay-driven productivity and memory aid built around tactile feedback, liquid shader physics and fast AI text classification.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/Juice">Ghigog/Juice <span class="repo-link__meta">&middot; Kotlin + Jetpack Compose &middot; last commit 31 October 2026</span></a>
+        <a class="repo-link" href="https://github.com/Ghigog/Juice">Ghigog/Juice <span class="repo-link__meta">&middot; Kotlin + Jetpack Compose &middot; last commit 13 December 2026</span></a>
 
         <h2>One swipe from anywhere</h2>
         <p style="margin-bottom:30px">Juice is not a list app you open; it is a quick-access overlay. A thin touchable strip sits at the top-center of the screen, similar in spirit to the Pixel&rsquo;s bottom gesture bar &mdash; swipe it, or tap it, and the overlay opens over whatever you were doing. It runs as a small <code>TYPE_APPLICATION_OVERLAY</code> window with no <code>AccessibilityService</code>, since the strip does not need one and skipping it removes the main Play Store review risk.</p>
@@ -297,15 +303,21 @@
         <h2>The liquid itself</h2>
         <p style="margin-bottom:30px">The Thirst Meter is a particle fluid, not an animated bar: viscoelastic particles simulated at a fixed 60Hz, with gravity read from the accelerometer so the juice runs to whichever side of the phone is down, and a finger on the card, a carousel snap or a completion all kick it sideways. Shakes and fast swipes raise agitation, turning the surface to foam with bubbles that rise and pop. The simulation steps on its own thread and hands finished frames to the UI, so physics never holds up a frame; a full meter runs to about 1,800 particles.</p>
 
+        <h2>Categories, each its own juice</h2>
+        <p style="margin-bottom:30px">Cards now live in categories you swipe between on the centre card. Each keeps its own meter and its own juice colour, which the liquid blends into as you switch, while XP and level stay shared across them. Long-tap a category&rsquo;s name to lift it and drag it into a new order on the shelf.</p>
+
+        <h2>Coaches and routines</h2>
+        <p style="margin-bottom:30px">Coaches are characters you meet on a card and then chat with. Each has a category of their own, and can propose regular tasks that you confirm into Routines, which the main screen shows first on the days they are due. Cards with a date get a reminder, and editing a deadline sets a fresh one. A search button beside the capture box filters cards by title.</p>
+
         <h2>Where it is</h2>
-        <p style="margin-bottom:0">The build is an Android MVP, alpha by its own APK name (<code>juice-alpha</code>) &mdash; iOS and desktop wait for the Android core to prove out first. Testing is scoped to Pixel devices for now, in a closed beta with a small group.</p>
+        <p style="margin-bottom:0">Still an Android MVP in closed beta on Pixel devices; iOS and desktop wait for the Android core to prove out first. The Groq key is now kept in encrypted storage on the phone, notes stay out of logs and the clipboard, and the beta APK is built by a manual Deploy workflow.</p>
       </article>
 
       <article class="sheet-doc" data-doc="fum" data-share-image="../assets/flame.png">
-        <div class="sheet-doc__eyebrow" style="color:#FF2E4C">Personal &middot; in development &middot; last commit October 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#FF2E4C">Personal &middot; in development &middot; last commit December 2026</div>
         <h1>F-U-M</h1>
         <p class="sheet-doc__lede">A job-search agent built for one person: it finds postings on Greenhouse and Lever, drafts a cover letter and the application&rsquo;s answers, and never submits anything you have not approved.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/F-U-M">Ghigog/F-U-M <span class="repo-link__meta">&middot; private &middot; Next.js + TypeScript + Prisma &middot; last commit 28 October 2026</span></a>
+        <a class="repo-link" href="https://github.com/Ghigog/F-U-M">Ghigog/F-U-M <span class="repo-link__meta">&middot; private &middot; Next.js + TypeScript + Prisma &middot; last commit 2 December 2026</span></a>
 
         <h2>Revolution and Analog</h2>
         <p style="margin-bottom:30px">Two ideas shape how it looks, sounds and behaves. Revolution: a black wall with stencil spray-paint headings &mdash; the employee holds the power. Analog: paper, pencil and rubber stamps for anything you approve &mdash; these are tools that are yours. Every sound is synthesised with Web Audio, no audio files: a paper rustle for navigation, a pencil scratch while typing, a low thud when a stamp lands, a spray-can hiss for the one primary action on a screen.</p>
@@ -317,6 +329,12 @@
           <div class="feature-card"><div class="feature-card__title">Needs Human, never a guess</div><p>An unclear field or an unexpected application-tracking-system step stops and records an issue rather than inventing an answer.</p></div>
           <div class="feature-card"><div class="feature-card__title">Personal data is encrypted at rest</div><p>The profile and anything else that identifies you is encrypted in the database, not just in transit.</p></div>
         </div>
+
+        <h2>From your CV to a short list</h2>
+        <p style="margin-bottom:30px">The search form is gone. F-U-M reads your CV for the titles you hold and the countries you have worked in, and one Find jobs button searches job sites from that. Each posting is checked for whether you can actually apply from where you are allowed to work, and the ones you can&rsquo;t are stamped, faded and sunk to the bottom. What is left is scored on how well your skills and experience fit what the job asks for, with a pay estimate, the work mode, and a Remote only box.</p>
+
+        <h2>A CV editor with a typewriter</h2>
+        <p style="margin-bottom:30px">Your CV is now a document F-U-M keeps, encrypted, and you can import one, edit it on its own page and download it as a PDF named after you. Saving it updates your profile. The editor types like a typewriter: the page feeds from a platen, letters strike and keys tick.</p>
 
         <h2>Built by its own tool</h2>
         <p style="margin-bottom:0">F-U-M is one of the repositories Formic carries: its <code>.github/workflows/formic-agent.yml</code> runs Formic&rsquo;s agent loop against a ticket and pushes the result to a <code>formic-staging/</code> branch, which is why its own contributor notes say not to hand-edit that workflow, or to commit, push or branch directly &mdash; Formic does that after checking the change.</p>
@@ -486,10 +504,10 @@
       </article>
 
       <article class="sheet-doc" data-doc="navi">
-        <div class="sheet-doc__eyebrow" style="color:#5A4BD6">Personal &middot; in development &middot; last commit September 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#5A4BD6">Personal &middot; in development &middot; last commit December 2026</div>
         <h1>Navi</h1>
         <p class="sheet-doc__lede">A desktop companion shaped like the fairy from Ocarina of Time. She follows the cursor, answers questions about what is on the screen, and has moods you have to look after.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/navi-agent">Ghigog/navi-agent <span class="repo-link__meta">&middot; Electron + TypeScript &middot; last commit 29 September 2026</span></a>
+        <a class="repo-link" href="https://github.com/Ghigog/navi-agent">Ghigog/navi-agent <span class="repo-link__meta">&middot; Electron + TypeScript &middot; last commit 15 December 2026</span></a>
 
         <h2>A companion first</h2>
         <p style="margin-bottom:30px">&ldquo;She should be somewhat capricious, so I need to look after her, like a virtual pet.&rdquo; Her moods really do affect how helpful she is, and that is the point rather than a bug. The one line a mood may never cross is honesty: she can be terse, reluctant or unwilling, and never invent a fact or misreport your screen.</p>
@@ -502,6 +520,12 @@
 
         <h2>Hands, behind a gate</h2>
         <p style="margin-bottom:30px">She can read and act on other apps through the macOS accessibility tree rather than guessing at pixel coordinates from a screenshot. The safety gate shipped before that ability did: deny by default, apps she may never touch, a limit on actions per turn, a kill switch, and an audit log she cannot edit.</p>
+
+        <h2>One Navi, more than one screen</h2>
+        <p style="margin-bottom:30px">In late November her mind moved into navi-core, a small always-on server that keeps her memory and moods, so the Mac app is one body among several: an Android app with a floating fairy, Telegram, where she takes photos and voice notes, and other computers, which join from her menu. She now installs on Apple Silicon Macs from a .dmg rebuilt on every change.</p>
+
+        <h2>More she can do</h2>
+        <p style="margin-bottom:30px">She can search the web and read a page, with no key needed, take tools from MCP servers through the same approval gate, find and open folders, copy and paste between apps, and minimise, maximise or close a window by flying to its button first. She glances at the app in front of you on her own, wonders whether a notification matters instead of reading it back, and answers with a word before she acts. She speaks only in her own voice, with a babble of wordless sounds when she is touched, and a fatigue meter means she can tire.</p>
 
         <h2>The Triforce</h2>
         <p style="margin-bottom:0">A rule-based emotion system scores every interaction on Courage, Wisdom and Power, and keeps those with a Love Meter between sessions. The three scores tint the fairy, and a first-person inner-state block goes into every system prompt &mdash; so her colour and her manner are the same state, read two ways.</p>
@@ -524,19 +548,23 @@
       </article>
 
       <article class="sheet-doc" data-doc="deafening">
-        <div class="sheet-doc__eyebrow" style="color:#0EA5AD">Client project &middot; shipped &middot; last commit August 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#0EA5AD">Client project &middot; v2 rebuild &middot; last commit November 2026</div>
         <h1>Deafening</h1>
-        <p class="sheet-doc__lede">A mobile-first attendance and student-management platform for Deafening Dance Academy in Guayaquil, Ecuador &mdash; QR check-in, package balances and payment review in one app.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/deafening-app">Ghigog/deafening-app <span class="repo-link__meta">&middot; private &middot; Node.js + Express + MongoDB &middot; last commit 28 August 2026</span></a>
+        <p class="sheet-doc__lede">The platform that runs Deafening Dance Academy in Guayaquil, Ecuador: sign-up, a level after the trial class, package sales with payment review, and QR check-in at the door.</p>
+        <a class="repo-link" href="https://github.com/Ghigog/deafening-app">Ghigog/deafening-app <span class="repo-link__meta">&middot; private &middot; NestJS + React + PostgreSQL &middot; last commit 18 November 2026</span></a>
 
-        <h2>QR at the door</h2>
-        <p style="margin-bottom:30px">Every student carries a personal QR code. A professor scans it from their phone&rsquo;s browser at check-in, and the system deducts a class from the student&rsquo;s active package automatically, logging who scanned whom and when.</p>
+        <h2>Rebuilt from the ground up</h2>
+        <p style="margin-bottom:30px">The first version, a Node and MongoDB app, shipped in August. From late October it was rebuilt as a TypeScript monorepo: a NestJS API on PostgreSQL, a responsive React web app, and a shared package of permissions and validation rules both sides use. The old version&rsquo;s tickets are kept as the reference for the academy&rsquo;s business rules.</p>
 
-        <h2>A person reviews every payment</h2>
-        <p style="margin-bottom:30px">Payment is still manual: a student uploads a photo of their bank transfer (<em>comprobante</em>), and the purchase sits pending until an admin approves or rejects it &mdash; nothing activates on its own. Automated card processing through Kushki, the Ecuadorian standard, with the deferred-payment plans local banks offer, is an open ticket rather than built.</p>
+        <div class="feature-grid">
+          <div class="feature-card"><div class="feature-card__title">Everyone at the academy</div><p>Students, administration, the door, professors, collaborators and the director each get their own view, with access profiles the director can edit and an audit log.</p></div>
+          <div class="feature-card"><div class="feature-card__title">The day to day</div><p>A class calendar with substitutes, credits for any class, guardians and consents, grades, announcements, notifications and event sign-up.</p></div>
+          <div class="feature-card"><div class="feature-card__title">Payments, still reviewed</div><p>Students upload their transfer receipt and a person approves it. The app now says which charges each payment went to, and offers a renewal when two classes or fewer are left.</p></div>
+          <div class="feature-card"><div class="feature-card__title">A new student app</div><p>The student portal was rebuilt on a new design, with professors&rsquo; photos, who teaches each class, and pictures for events.</p></div>
+        </div>
 
-        <h2>Built for a studio&rsquo;s Wi-Fi, not a datacenter</h2>
-        <p style="margin-bottom:0">Login is rate-limited per IP and per email, with counters kept in MongoDB rather than process memory so the limit holds across serverless cold starts &mdash; the detail that matters when every device in the building shares one connection. Package expiry is checked passively, read on the student&rsquo;s own next visit to the app rather than off a schedule, which suits a deployment with no server of its own to run one on.</p>
+        <h2>Staging before production</h2>
+        <p style="margin-bottom:0">One Docker command runs the whole app locally with example data. On the server, staging and production run side by side, and production uses exactly the images that were tried on staging, with the real data in a managed database and uploads in object storage.</p>
       </article>
 
     </div>
