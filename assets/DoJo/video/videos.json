@@ -1,0 +1,83 @@
+{
+  "card": "Press Play.mp4",
+  "videos": [
+    {
+      "key": "Press Play",
+      "title": "Press Play",
+      "cuts": [
+        {
+          "src": "Press Play (1).mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Press Play (1).jpg"
+        },
+        {
+          "src": "Press Play (2).mp4",
+          "width": 1080,
+          "height": 1920,
+          "poster": "Press Play (2).jpg"
+        },
+        {
+          "src": "Press Play.mp4",
+          "width": 1080,
+          "height": 1080,
+          "poster": "Press Play.jpg"
+        }
+      ]
+    },
+    {
+      "key": "Tap the Coach",
+      "title": "Tap the Coach",
+      "cuts": [
+        {
+          "src": "Tap the Coach (1).mp4",
+          "width": 1080,
+          "height": 1080,
+          "poster": "Tap the Coach (1).jpg"
+        },
+        {
+          "src": "Tap the Coach.mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Tap the Coach.jpg"
+        }
+      ]
+    },
+    {
+      "key": "Match the Speed by Ear",
+      "title": "Match the Speed by Ear",
+      "cuts": [
+        {
+          "src": "Match the Speed by Ear (1).mp4",
+          "width": 1350,
+          "height": 1080,
+          "poster": "Match the Speed by Ear (1).jpg"
+        },
+        {
+          "src": "Match the Speed by Ear.mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Match the Speed by Ear.jpg"
+        }
+      ]
+    },
+    {
+      "key": "Dig Through Your Crate",
+      "title": "Dig Through Your Crate",
+      "cuts": [
+        {
+          "src": "Dig Through Your Crate (1).mp4",
+          "width": 1080,
+          "height": 1920,
+          "poster": "Dig Through Your Crate (1).jpg"
+        },
+        {
+          "src": "Dig Through Your Crate.mp4",
+          "width": 1350,
+          "height": 1080,
+          "poster": "Dig Through Your Crate.jpg"
+        }
+      ]
+    }
+  ]
+}
