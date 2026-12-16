@@ -137,18 +137,20 @@
   function sortVideos(folder, list, card, doc) {
     const asset = (name) => `${folder}/${encodeURIComponent(name)}`;
     const videos = list.map((v) => ({
+      key: v.key,
       title: v.title,
       cuts: v.cuts.map((c) => ({ ...c, url: asset(c.src), poster: c.poster ? asset(c.poster) : null })),
     }));
-    // A manifest "card" pins the home-page card to that one cut.
-    const pinned = card && videos.flatMap((v) => v.cuts).find((c) => c.src === card);
+    // A manifest "card" gives the home-page card its own video (by key) or pins it to one cut (by file).
+    const byKey = card && videos.find((v) => v.key === card);
+    const byCut = card && videos.flatMap((v) => v.cuts).find((c) => c.src === card);
     // Videos already embedded in the sheet's text aren't repeated under "More videos".
     const embedded = new Set([...doc.querySelectorAll('video[src], video source[src]')]
       .map((el) => new URL(el.getAttribute('src'), location.href).href));
     const inSheet = (v) => v.cuts.some((c) => embedded.has(new URL(c.url, location.href).href));
     return {
       cover: videos[0].cuts,
-      card: pinned ? [pinned] : videos[0].cuts,
+      card: byKey ? byKey.cuts : byCut ? [byCut] : videos[0].cuts,
       extras: videos.slice(1).filter((v) => !inSheet(v)),
     };
   }

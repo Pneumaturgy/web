@@ -349,16 +349,12 @@
         <p style="margin-bottom:0">F-U-M is one of the repositories Formic carries: its <code>.github/workflows/formic-agent.yml</code> runs Formic&rsquo;s agent loop against a ticket and pushes the result to a <code>formic-staging/</code> branch, which is why its own contributor notes say not to hand-edit that workflow, or to commit, push or branch directly &mdash; Formic does that after checking the change.</p>
       </article>
 
-      <article class="sheet-doc" data-doc="vapor" data-videos="../assets/Vapor/video" data-share-title="Vapor Music · open beta" data-share-description="A local-first music player that moves between tracks by tempo and key instead of shuffling. Free download for macOS, Windows, Linux and Android.">
+      <article class="sheet-doc" data-doc="vapor" data-videos="../assets/Vapor/video" data-share-image="../assets/Vapor/VibeDJ.jpg" data-share-title="Vapor Music · open beta" data-share-description="A local-first music player that moves between tracks by tempo and key instead of shuffling. Free download for macOS, Windows, Linux and Android.">
         <div class="sheet-doc__eyebrow" style="color:#7E6EE8">Personal &middot; open beta &middot; v2.1.0</div>
         <h1>Vapor Music</h1>
         <p class="sheet-doc__lede">A local-first music player that analyses your own library on your own machine, and moves between tracks by tempo and key instead of shuffling.</p>
         <a class="repo-link" style="margin-bottom:16px" href="https://github.com/Ghigog/vapor-music">Ghigog/vapor-music <span class="repo-link__meta">&middot; Rust + Tauri &middot; last commit 5 October 2026</span></a>
         <div style="margin:0 0 30px;display:flex;flex-wrap:wrap;align-items:center;gap:10px"><a class="btn btn--dark" href="https://github.com/Ghigog/vapor-music/releases/latest">Download the beta</a><a class="btn btn--soft" href="https://github.com/Ghigog/vapor-music/releases">All builds</a> <span style="font:400 13px/1.6 var(--font-body);color:var(--ink-4)">macOS, Windows, Linux and Android, on GitHub</span></div>
-
-        <figure style="margin:0 0 34px">
-          <img src="../assets/Vapor/VaporKeyArt.jpg" alt="The Vapor Music mark and wordmark" style="width:100%;border-radius:20px;display:block">
-        </figure>
 
         <h2>Three crates that touch nothing</h2>
         <div class="feature-grid" style="margin-bottom:30px">
@@ -368,11 +364,21 @@
         </div>
         <p style="margin-bottom:30px">None of those three open a socket or a file. The Tauri shell owns the audio device, the WebDAV sync, the keychain and the filesystem, which is what keeps the analysis honest and testable.</p>
 
+        <figure style="margin:0 0 30px">
+          <video src="../assets/Vapor/video/Social%203%20-%20Your%20Data%20(3).mp4" poster="../assets/Vapor/video/Social%203%20-%20Your%20Data%20(3).jpg" controls muted playsinline preload="none" style="width:100%;aspect-ratio:16/9;border-radius:20px;display:block;background:#16120F"></video>
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">Your data stays on your machine.</figcaption>
+        </figure>
+
         <h2>It was a Godot app until August</h2>
         <p style="margin-bottom:30px">The original build, and its C++ GDExtension wrapping Essentia and Rubber Band, was deleted on 21 August 2026 and preserved on the tag <code>godot-final-v1.78</code> &mdash; eighty release notes' worth of history, kept rather than thrown away. The rewrite also moved the licence off AGPL; it is proprietary now, all rights reserved.</p>
 
         <h2>The DJ, steered</h2>
         <p style="margin-bottom:30px">September&rsquo;s work went into the listening. Vibe DJ now actually steers along its energy curve, deciding one track at a time, and it conducts whichever list you pressed play on. The library became one view, ranked by what actually gets played; artist pages show albums with their tracks rather than a table, and genre, artist and album all link through from the liner notes.</p>
+
+        <figure style="margin:0 0 30px">
+          <video src="../assets/Vapor/video/Social%204%20-%20Library%20Tour%20(3).mp4" poster="../assets/Vapor/video/Social%204%20-%20Library%20Tour%20(3).jpg" controls muted playsinline preload="none" style="width:100%;aspect-ratio:16/9;border-radius:20px;display:block;background:#16120F"></video>
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">A tour of the library.</figcaption>
+        </figure>
 
         <h2>Open beta</h2>
         <p style="margin-bottom:0">Vapor Music is in open beta: anyone can download it from the GitHub releases page, and one tag builds macOS, Windows, Linux and Android. Sync still needs a WebDAV URL, which is a real barrier for a normal person; native Proton Drive, Mega, Google Drive and Dropbox backends are wanted and not built.</p>
