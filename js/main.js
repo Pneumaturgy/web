@@ -134,13 +134,23 @@
   const videoSets = new Map();
   const cardVideos = [];
 
-  function sortVideos(folder, list) {
+  function sortVideos(folder, list, card, doc) {
     const asset = (name) => `${folder}/${encodeURIComponent(name)}`;
     const videos = list.map((v) => ({
       title: v.title,
       cuts: v.cuts.map((c) => ({ ...c, url: asset(c.src), poster: c.poster ? asset(c.poster) : null })),
     }));
-    return { cover: videos[0].cuts, extras: videos.slice(1) };
+    // A manifest "card" pins the home-page card to that one cut.
+    const pinned = card && videos.flatMap((v) => v.cuts).find((c) => c.src === card);
+    // Videos already embedded in the sheet's text aren't repeated under "More videos".
+    const embedded = new Set([...doc.querySelectorAll('video[src], video source[src]')]
+      .map((el) => new URL(el.getAttribute('src'), location.href).href));
+    const inSheet = (v) => v.cuts.some((c) => embedded.has(new URL(c.url, location.href).href));
+    return {
+      cover: videos[0].cuts,
+      card: pinned ? [pinned] : videos[0].cuts,
+      extras: videos.slice(1).filter((v) => !inSheet(v)),
+    };
   }
 
   function fit(cuts, width, height) {
@@ -185,7 +195,7 @@
     new ResizeObserver(() => {
       const { width, height } = card.getBoundingClientRect();
       if (!width || !height) return;
-      const pick = fit(set.cover, width, height);
+      const pick = fit(set.card, width, height);
       if (pick === current) return;
       current = pick;
       load(el, pick);
@@ -279,16 +289,17 @@
   docs.filter((d) => d.dataset.videos).forEach(async (doc) => {
     const folder = doc.dataset.videos;
     let list;
+    let card;
     try {
       const res = await fetch(`${folder}/videos.json`);
       if (!res.ok) return;
-      list = (await res.json()).videos;
+      ({ videos: list, card } = await res.json());
     } catch {
       return;
     }
     if (!list || !list.length) return;
     const key = doc.dataset.doc;
-    const set = sortVideos(folder, list);
+    const set = sortVideos(folder, list, card, doc);
     videoSets.set(key, set);
     openers.filter((b) => b.dataset.sheet === key && b.classList.contains('card')).forEach((card) => setupCard(card, set));
     if (currentKey === key && !overlay.hidden) showSheetVideos(doc);

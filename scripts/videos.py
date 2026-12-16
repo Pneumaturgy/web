@@ -19,7 +19,9 @@ carrying data-videos="<folder>":
     shown in the cut that best fits the screen.
 
 Order in videos.json is kept between runs and new videos are added at the
-end, so reorder the list by hand to choose the cover.
+end, so reorder the list by hand to choose the cover. To pin the card to one
+cut instead of the best fit, add "card": "<file>.mp4" at the top of
+videos.json; it is kept between runs too.
 Standard library only (ffmpeg is optional, for posters).
 """
 
@@ -105,8 +107,11 @@ def group_of(name):
 def index(folder):
     manifest = folder / "videos.json"
     previous = []
+    card = None
     if manifest.exists():
-        previous = [v["key"] for v in json.loads(manifest.read_text())["videos"] if "key" in v]
+        old = json.loads(manifest.read_text())
+        previous = [v["key"] for v in old["videos"] if "key" in v]
+        card = old.get("card")
 
     groups = {}
     for path in sorted(folder.glob("*.mp4")):
@@ -125,7 +130,12 @@ def index(folder):
     order += sorted(k for k in groups if k not in order)
     videos = [groups[k] for k in order]
 
-    manifest.write_text(json.dumps({"videos": videos}, indent=2) + "\n")
+    out = {"videos": videos}
+    if card and any(c["src"] == card for v in videos for c in v["cuts"]):
+        out = {"card": card, **out}
+    elif card:
+        print(f"  dropped card {card}: no such cut", file=sys.stderr)
+    manifest.write_text(json.dumps(out, indent=2) + "\n")
     print(f"{manifest.relative_to(ROOT)}: {len(videos)} videos")
     for v in videos:
         cuts = ", ".join(f"{c['width']}x{c['height']}" for c in v["cuts"])
