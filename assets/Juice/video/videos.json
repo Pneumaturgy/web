@@ -1,0 +1,35 @@
+{
+  "card": "Juice Promo.mp4",
+  "videos": [
+    {
+      "key": "Juice Promo",
+      "title": "Juice Promo",
+      "cuts": [
+        {
+          "src": "Juice Promo (1).mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Juice Promo (1).jpg"
+        },
+        {
+          "src": "Juice Promo (2).mp4",
+          "width": 1080,
+          "height": 1080,
+          "poster": "Juice Promo (2).jpg"
+        },
+        {
+          "src": "Juice Promo (3).mp4",
+          "width": 1350,
+          "height": 1080,
+          "poster": "Juice Promo (3).jpg"
+        },
+        {
+          "src": "Juice Promo.mp4",
+          "width": 1080,
+          "height": 1920,
+          "poster": "Juice Promo.jpg"
+        }
+      ]
+    }
+  ]
+}
