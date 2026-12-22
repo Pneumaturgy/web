@@ -1347,6 +1347,8 @@ code {
 @media (max-width: 1000px) {
   .grid { grid-auto-rows: auto; grid-auto-flow: row; }
   .card--h2 { grid-row: span 1; }
+  /* Juice's card plays its 9:16 promo, so it stays tall in one column too. */
+  .card[data-sheet="juice"].has-video { min-height: 600px; }
 }
 
 @media (max-width: 640px) {
