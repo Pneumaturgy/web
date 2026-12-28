@@ -1323,12 +1323,12 @@ code {
 .card[data-sheet="mollusk"] .card__video { height: auto; aspect-ratio: 16 / 9; }
 .card[data-sheet="mollusk"].has-video .card-logo__figure { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
 .card[data-sheet="mollusk"].has-video .card-logo__figure img { display: none; }
-/* F-U-M's square promo works the same way: the whole square on top, the words below.
-   The max-height keeps it clear of the words where the columns run wide. */
-.card[data-sheet="fum"].has-video { background: #0A090B; }
-.card[data-sheet="fum"].has-video::before { content: none; }
-.card[data-sheet="fum"] .card__video { height: auto; aspect-ratio: 1; max-height: calc(100% - 184px); }
-.card[data-sheet="fum"].has-video .card-logo__figure { flex: 0 1 auto; min-height: 0; padding: 0; aspect-ratio: 1; }
+/* F-U-M's small card has three lines of text over a promo that is mostly big type, so the
+   lower half goes near-black behind the words and the logo's space gives way to them. */
+.card[data-sheet="fum"].has-video::before {
+  background: linear-gradient(180deg, rgba(10, 9, 11, 0.1) 0%, rgba(10, 9, 11, 0.15) 26%, rgba(10, 9, 11, 0.88) 46%, rgba(10, 9, 11, 0.95) 100%);
+}
+.card[data-sheet="fum"].has-video .card-logo__figure { min-height: 0; padding: 0; }
 .card[data-sheet="fum"].has-video .card-logo__figure img { display: none; }
 
 .sheet-media { margin: 0 0 34px; }
@@ -1367,6 +1367,8 @@ code {
   .card--h2 { grid-row: span 1; }
   /* Juice's card plays its 9:16 promo, so it stays tall in one column too. */
   .card[data-sheet="juice"].has-video { min-height: 600px; }
+  /* F-U-M's plays its 1:1 promo, so it stays square instead of stretching to match Juice. */
+  .card[data-sheet="fum"].has-video { aspect-ratio: 1; align-self: start; }
 }
 
 @media (max-width: 640px) {

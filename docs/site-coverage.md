@@ -114,7 +114,7 @@ Collected from the repositories and delivered on the `site-assets` branch of
 | By Jove | `ByJoveLogo.png`, `Skydome.jpg` | Skydome behind the card gradient, mark top-right; skydome again as a figure in the sheet |
 | Vapor Music | `VaporLogo.png`, `VaporKeyArt.jpg` | Logo card; key art opens the sheet |
 | Lytra | `LytraLogo.png` | Logo card |
-| F-U-M | `FUMIcon.svg`, `video/`, `screenshots/` | The square promo plays on the card, and the cut that fits the screen opens the sheet. `Fit or Pay` and `Your Stamp` are short clips cut from the 16:9 promo. The JPGs are web copies of the 16:9 originals in `screenshots/`, which also holds the other three shapes, not shown |
+| F-U-M | `FUMIcon.svg`, `video/`, `screenshots/` | The square promo fills a small one-by-one card, and the cut that fits the screen opens the sheet. `Fit or Pay` and `Your Stamp` are short clips cut from the 16:9 promo. The JPGs are web copies of the 16:9 originals in `screenshots/`, which also holds the other three shapes, not shown |
 | Mollusk | `MolluskLogo.png`, `Architecture.png`, `video/`, nine screenshots | 16:9 Full Story on the card, 5:4 The Lake opens the sheet; the architecture diagram illustrates "Three processes". The JPGs are web copies of the originals in `screenshots/`, which also holds four alternate crops not shown |
 | Orison | `OrisonLogo.png` | **Dark** logo card — the mark is white on transparency and is invisible on white |
 
