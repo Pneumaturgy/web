@@ -84,9 +84,13 @@ def video_size(path):
 
 
 def poster(video):
-    """Write <name>.jpg from the first second of the video, if ffmpeg exists."""
+    """Write <name>.jpg from the first second of the video, if ffmpeg exists.
+
+    An existing poster is kept, so one picked by hand (for a video that opens
+    on black, say) survives a re-run. Delete the .jpg to have it made again.
+    """
     out = video.with_suffix(".jpg")
-    if out.exists() and out.stat().st_mtime >= video.stat().st_mtime:
+    if out.exists():
         return out.name
     if not shutil.which("ffmpeg"):
         return None

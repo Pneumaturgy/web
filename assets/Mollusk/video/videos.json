@@ -1,0 +1,47 @@
+{
+  "card": "Full Story.mp4",
+  "videos": [
+    {
+      "key": "The Lake",
+      "title": "The Lake",
+      "cuts": [
+        {
+          "src": "The Lake.mp4",
+          "width": 1350,
+          "height": 1080,
+          "poster": "The Lake.jpg"
+        }
+      ]
+    },
+    {
+      "key": "Full Story",
+      "title": "Full Story",
+      "cuts": [
+        {
+          "src": "Full Story (1).mp4",
+          "width": 1080,
+          "height": 1920,
+          "poster": "Full Story (1).jpg"
+        },
+        {
+          "src": "Full Story.mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Full Story.jpg"
+        }
+      ]
+    },
+    {
+      "key": "Moods",
+      "title": "Moods",
+      "cuts": [
+        {
+          "src": "Moods.mp4",
+          "width": 1080,
+          "height": 1080,
+          "poster": "Moods.jpg"
+        }
+      ]
+    }
+  ]
+}
