@@ -1311,6 +1311,13 @@ code {
 /* Outranks the per-project tints (.card-logo[data-sheet] ...), some of which come later. */
 .card.card-logo.has-video .card-logo__figure { background: none; }
 .card-logo.has-video .card-logo__figure img { visibility: hidden; }
+/* Mollusk's promo is 16:9 with small text near its edges, so the card shows the whole
+   frame across the top, uncropped, and the words sit below it on the video's own black. */
+.card[data-sheet="mollusk"].has-video { background: #000; }
+.card[data-sheet="mollusk"].has-video::before { content: none; }
+.card[data-sheet="mollusk"] .card__video { height: auto; aspect-ratio: 16 / 9; }
+.card[data-sheet="mollusk"].has-video .card-logo__figure { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
+.card[data-sheet="mollusk"].has-video .card-logo__figure img { display: none; }
 
 .sheet-media { margin: 0 0 34px; }
 .sheet-media video {

@@ -114,7 +114,7 @@ Collected from the repositories and delivered on the `site-assets` branch of
 | By Jove | `ByJoveLogo.png`, `Skydome.jpg` | Skydome behind the card gradient, mark top-right; skydome again as a figure in the sheet |
 | Vapor Music | `VaporLogo.png`, `VaporKeyArt.jpg` | Logo card; key art opens the sheet |
 | Lytra | `LytraLogo.png` | Logo card |
-| Mollusk | `MolluskLogo.png`, `Architecture.png` | Logo card; the architecture diagram illustrates "Three processes" |
+| Mollusk | `MolluskLogo.png`, `Architecture.png`, `video/`, `screenshots/` | 16:9 Full Story on the card, 5:4 The Lake opens the sheet; the architecture diagram illustrates "Three processes". The screenshots are kept for reference and not shown |
 | Orison | `OrisonLogo.png` | **Dark** logo card — the mark is white on transparency and is invisible on white |
 
 Putting the pale mark on a dark plate solved it without redrawing
