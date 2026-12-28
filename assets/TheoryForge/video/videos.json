@@ -1,0 +1,35 @@
+{
+  "card": "Theory Forge.mp4",
+  "videos": [
+    {
+      "key": "Theory Forge",
+      "title": "Theory Forge",
+      "cuts": [
+        {
+          "src": "Theory Forge (1).mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Theory Forge (1).jpg"
+        },
+        {
+          "src": "Theory Forge (2).mp4",
+          "width": 1350,
+          "height": 1080,
+          "poster": "Theory Forge (2).jpg"
+        },
+        {
+          "src": "Theory Forge (3).mp4",
+          "width": 1080,
+          "height": 1920,
+          "poster": "Theory Forge (3).jpg"
+        },
+        {
+          "src": "Theory Forge.mp4",
+          "width": 1080,
+          "height": 1080,
+          "poster": "Theory Forge.jpg"
+        }
+      ]
+    }
+  ]
+}
