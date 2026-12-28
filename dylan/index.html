@@ -137,18 +137,9 @@
     <button type="button" class="card card-logo card--h2" data-sheet="mollusk">
       <div class="card-logo__figure"><img src="../assets/Mollusk/MolluskLogo.png" alt="Mollusk"></div>
       <div class="card-logo__text">
-        <div class="card__eyebrow" style="color:#C97B1F">In development<span class="card__eyebrow-line">Last commit Sep 2026</span></div>
+        <div class="card__eyebrow" style="color:#C97B1F">In development<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
         <div class="card__title">Mollusk</div>
-        <p class="card__body">An agent that runs a living-room machine, so the computer is operated by talking to it instead of through a desktop.</p>
-      </div>
-    </button>
-
-    <button type="button" class="card card-logo card-logo--dark card--h2" data-sheet="navi">
-      <div class="card-logo__figure"><img src="../assets/Navi/NaviLogo.png" alt="Navi"></div>
-      <div class="card-logo__text">
-        <div class="card__eyebrow" style="color:#9FD8C9">In development<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
-        <div class="card__title">Navi</div>
-        <p class="card__body">The fairy from Ocarina of Time, living on your desktop. She answers questions about your screen, and knows when to keep quiet.</p>
+        <p class="card__body">A creature that lives in a living-room computer and runs it for you when you talk to him. Now carrying everything Navi learned.</p>
       </div>
     </button>
 
@@ -290,7 +281,7 @@
         <p style="margin-bottom:30px">Tickets that depend on each other build on the open pull request below them instead of waiting, and are rebuilt when it moves. A run that commits nothing for half an hour restarts, then blocks and says why. When a provider&rsquo;s usage limit is hit, every agent on that key shows a grey clock instead of a red warning, and a golden bell, earned at a colony level, rings the work back on a minute after the limit resets. Each card counts the tokens spent in every column.</p>
 
         <h2>The factory</h2>
-        <p style="margin-bottom:0">The newest view opens over the board: a map of your projects, their agents and stages as buildings on soil, panned with a trackpad or WASD, where a double tap builds and each building shows the prompt it runs, ready to edit. Formic still builds itself, and Navi, Juice, F-U-M, By Jove and DoJo all carry its agent workflow.</p>
+        <p style="margin-bottom:0">The newest view opens over the board: a map of your projects, their agents and stages as buildings on soil, panned with a trackpad or WASD, where a double tap builds and each building shows the prompt it runs, ready to edit. Formic still builds itself, and Juice, F-U-M, By Jove and DoJo all carry its agent workflow.</p>
       </article>
 
       <article class="sheet-doc" data-doc="juice" data-videos="../assets/Juice/video">
@@ -496,54 +487,38 @@
       </article>
 
       <article class="sheet-doc" data-doc="mollusk">
-        <div class="sheet-doc__eyebrow" style="color:#C97B1F">Personal &middot; in development &middot; last commit September 2026</div>
+        <div class="sheet-doc__eyebrow" style="color:#C97B1F">Personal &middot; in development &middot; last commit December 2026</div>
         <h1>Mollusk</h1>
-        <p class="sheet-doc__lede">A voice and text agent that runs a living-room machine, so the computer is operated by talking to it rather than through a desktop and a file manager.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/mollusk">Ghigog/mollusk <span class="repo-link__meta">&middot; private &middot; Python &middot; last commit 2 September 2026</span></a>
+        <p class="sheet-doc__lede">A creature that lives in a living-room computer and runs it for you, so you talk to him instead of working through a desktop and a file manager. He now carries on the work of Navi, a desktop companion that used to be an app of its own.</p>
+        <a class="repo-link" href="https://github.com/Ghigog/mollusk">Ghigog/mollusk <span class="repo-link__meta">&middot; private &middot; Python + Rust &middot; last commit 27 December 2026</span></a>
+
+        <h2>What Navi gave him</h2>
+        <p>Navi was a separate app: a companion who lived on the desktop, answered questions about the screen, and had moods you had to look after. She is being merged into Mollusk for two reasons. Everything she taught us is worth more in one place, and she was named and drawn after a Nintendo character, so moving into Mollusk leaves that branding behind for something of our own.</p>
+        <p>The heart of her is already in him:</p>
+        <ul style="margin-bottom:30px">
+          <li><strong>Her feelings.</strong> Three numbers ask whether he understands you, knows enough, and can carry it out. Together they pick one of eight feelings, and like her he starts out shy.</li>
+          <li><strong>Her honesty.</strong> A mood may change how he speaks, never what is true or what he did.</li>
+          <li><strong>Her gut.</strong> If he says he did something and nothing actually ran, he is caught before you hear it.</li>
+          <li><strong>Her hurt.</strong> A mean moment holds his trust down until something kind repairs it, instead of just fading.</li>
+          <li><strong>Her tiredness.</strong> Hours of hard thinking wear him out, and rest brings him back.</li>
+        </ul>
+        <p style="margin-bottom:30px">She also worked out how to decide whether now is a good time to speak, how to act in other apps behind a safety gate, and how to be one companion across a computer, a phone and a chat app. Those lessons come with her.</p>
+
+        <h2>A body you can read</h2>
+        <p style="margin-bottom:30px">On the TV he is a glowing creature made of text on a black screen, with a prompt beside him and no badges or menus. How he moves tells you how he is: he keeps to the edge when he is shy, tilts his head when he doesn&rsquo;t follow you, turns amber when the machine runs hot, and grows a longer tail as the disk fills. He says his answers out loud, in English or Spanish.</p>
 
         <h2>Three processes</h2>
         <figure style="margin:0 0 24px">
           <img src="../assets/Mollusk/Architecture.png" alt="Mollusk architecture: a frontend over WebSocket to an agent daemon holding the skill registry, agent loop and safety layer, which reaches Ollama and the apps it launches" style="width:100%;border-radius:16px;display:block;background:#fff">
-          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">The architecture, from the repository&rsquo;s own docs.</figcaption>
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">An early diagram from the repository&rsquo;s own docs. The face has since become a native Rust app.</figcaption>
         </figure>
-        <p style="margin-bottom:30px">Ollama; a Python daemon holding the skills, the safety layer and the agent loop; and a browser frontend. Common phrases like &ldquo;run X&rdquo; or &ldquo;play X&rdquo; resolve against real indexes &mdash; Steam appmanifests, a scan of the media folder &mdash; and execute with no model call at all. Anything else falls through to an Ollama tool-calling loop, capped at five turns.</p>
+        <p style="margin-bottom:30px">Ollama is the brain, a Python daemon holds the skills, the mind and the safety layer, and the screen is his face. Exact commands like &ldquo;pause&rdquo; or &ldquo;louder&rdquo; run at once with no model call, and anything else goes to the brain. When a request works out, he remembers how he did it, so the next one like it is quicker.</p>
 
         <h2>The safety layer</h2>
         <p>Each call is judged on its declared effects rather than its arguments, and comes back allow, confirm or deny. Reads are allowed. System changes confirm. Privilege escalation, formatting a disk, and writes to <code>~/.ssh</code>, shell rc files or Mollusk&rsquo;s own code are denied outright. Deletes move to a daemon-owned trash and stay recoverable, so the only thing you are ever asked to confirm is emptying it.</p>
         <div class="dark-panel" style="margin-top:26px">
           <p style="margin-bottom:0">The README is unusually candid about the limit of this: the deny list is defence in depth, not a wall. A process the agent spawns can rewrite <code>guardrail.py</code>.</p>
         </div>
-
-        <h2 style="margin-top:36px">Mid-migration</h2>
-        <p style="margin-bottom:0">The NixOS deployment files still boot the cage compositor, which has been retired &mdash; it hands all input to the topmost window, which makes the agent unreachable the moment a game is running. Voice is on the roadmap and not built yet.</p>
-      </article>
-
-      <article class="sheet-doc" data-doc="navi">
-        <div class="sheet-doc__eyebrow" style="color:#5A4BD6">Personal &middot; in development &middot; last commit December 2026</div>
-        <h1>Navi</h1>
-        <p class="sheet-doc__lede">A desktop companion shaped like the fairy from Ocarina of Time. She follows the cursor, answers questions about what is on the screen, and has moods you have to look after.</p>
-        <a class="repo-link" href="https://github.com/Ghigog/navi-agent">Ghigog/navi-agent <span class="repo-link__meta">&middot; Electron + TypeScript &middot; last commit 15 December 2026</span></a>
-
-        <h2>A companion first</h2>
-        <p style="margin-bottom:30px">&ldquo;She should be somewhat capricious, so I need to look after her, like a virtual pet.&rdquo; Her moods really do affect how helpful she is, and that is the point rather than a bug. The one line a mood may never cross is honesty: she can be terse, reluctant or unwilling, and never invent a fact or misreport your screen.</p>
-
-        <h2>Rebuilt in September</h2>
-        <p style="margin-bottom:30px">Navi started in Godot. In September she was ported to Electron and TypeScript, with a small stateless Swift helper for the parts of macOS a web view cannot reach, and once the port did everything the original did, the Godot app was deleted. First launch walks you through choosing a model &mdash; Ollama on your own machine, or your own OpenAI key &mdash; and the macOS permissions, shown live. Voice runs through whisper and Piper, both off until you turn them on.</p>
-
-        <h2>Knowing when to speak</h2>
-        <p style="margin-bottom:30px">She can read a Google Calendar and tell you when it is time to leave. Whether to say anything at all is its own decision, made in steps: an activity signal for what you are doing, an interruption gate for whether now is a bad time, and a judgement turn that answers silent or speak. When she does speak, it is in a bubble that never takes the keyboard or jumps over your work, and an outcome log records how each interruption went.</p>
-
-        <h2>Hands, behind a gate</h2>
-        <p style="margin-bottom:30px">She can read and act on other apps through the macOS accessibility tree rather than guessing at pixel coordinates from a screenshot. The safety gate shipped before that ability did: deny by default, apps she may never touch, a limit on actions per turn, a kill switch, and an audit log she cannot edit.</p>
-
-        <h2>One Navi, more than one screen</h2>
-        <p style="margin-bottom:30px">In late November her mind moved into navi-core, a small always-on server that keeps her memory and moods, so the Mac app is one body among several: an Android app with a floating fairy, Telegram, where she takes photos and voice notes, and other computers, which join from her menu. She now installs on Apple Silicon Macs from a .dmg rebuilt on every change.</p>
-
-        <h2>More she can do</h2>
-        <p style="margin-bottom:30px">She can search the web and read a page, with no key needed, take tools from MCP servers through the same approval gate, find and open folders, copy and paste between apps, and minimise, maximise or close a window by flying to its button first. She glances at the app in front of you on her own, wonders whether a notification matters instead of reading it back, and answers with a word before she acts. She speaks only in her own voice, with a babble of wordless sounds when she is touched, and a fatigue meter means she can tire.</p>
-
-        <h2>The Triforce</h2>
-        <p style="margin-bottom:0">A rule-based emotion system scores every interaction on Courage, Wisdom and Power, and keeps those with a Love Meter between sessions. The three scores tint the fairy, and a first-person inner-state block goes into every system prompt &mdash; so her colour and her manner are the same state, read two ways.</p>
       </article>
 
       <article class="sheet-doc" data-doc="orison">

@@ -49,7 +49,7 @@ that.
 
 ## Related
 
-One of three local-model companions in different bodies, alongside
-[Navi](navi.md) (desktop) and [Mollusk](mollusk.md) (living-room appliance).
-Navi's emotion system was reused here. The repository runs
+A local-model companion, like [Mollusk](mollusk.md) (living-room creature).
+The emotion system of Navi, the desktop companion since folded into Mollusk,
+was reused here. The repository runs
 [Formic](formic.md)'s agent workflow.

@@ -43,8 +43,8 @@ Studio: By Jove (Ghigog/by_jove_godot, private), Por Nada
 (Pneumaturgy/PorNada), Arcade Tycoon (Pneumaturgy/ArcadeTycoon, scaffold
 only), Trinks (Pneumaturgy/GMTKjam), Cerdo (Ghigog/Cerdo).
 
-Personal: Formic, Navi, Orison, Quire, Vapor Music, Theory Forge, Seven
-Sages and Lytra are public; Mollusk is private.
+Personal: Formic, Orison, Quire, Vapor Music, Theory Forge, Seven
+Sages and Lytra are public; Mollusk, which now includes Navi, is private.
 
 Private repositories are labelled `private` on the site so a visitor knows
 the repository exists and the link is not broken — what is current about
@@ -63,7 +63,7 @@ itself or the obvious reading is wrong:
 - **Quire's first version is a speech engine, not a reader.** It plugs
   into the Boox's own Read Aloud; the README's "the Android app does not
   yet" is stale, since `app:companion` and `app:ttsservice` exist.
-- **Mollusk's and Theory Forge's September dates are a README link fix**,
+- **Theory Forge's September date is a README link fix**,
   not code. The site says "last commit" rather than implying everything is
   live.
 
@@ -115,10 +115,9 @@ Collected from the repositories and delivered on the `site-assets` branch of
 | Vapor Music | `VaporLogo.png`, `VaporKeyArt.jpg` | Logo card; key art opens the sheet |
 | Lytra | `LytraLogo.png` | Logo card |
 | Mollusk | `MolluskLogo.png`, `Architecture.png` | Logo card; the architecture diagram illustrates "Three processes" |
-| Navi | `NaviLogo.png` | **Dark** logo card — the mark is pale glass and washes out on white |
 | Orison | `OrisonLogo.png` | **Dark** logo card — the mark is white on transparency and is invisible on white |
 
-Putting the two pale marks on dark plates solved them without redrawing
+Putting the pale mark on a dark plate solved it without redrawing
 anything.
 
 ### Held back, with reasons
