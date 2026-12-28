@@ -447,11 +447,37 @@
         <p style="margin-bottom:0">Borderless, transparent, always on top, with per-pixel transparency, dressed in glass and water-ripple shaders. About a thousand lines across the overlay controller and three autoloads &mdash; small on purpose.</p>
       </article>
 
-      <article class="sheet-doc" data-doc="theoryforge">
+      <article class="sheet-doc" data-doc="theoryforge" data-videos="../assets/TheoryForge/video" data-share-image="../assets/TheoryForge/build.jpg">
         <div class="sheet-doc__eyebrow" style="color:#C97B1F">Personal &middot; shipped &middot; last commit September 2026</div>
         <h1>Theory Forge</h1>
         <p class="sheet-doc__lede">A browser tool for testing League of Legends builds. Stack items and levels on a champion and see the stats that come out.</p>
         <a class="repo-link" href="https://github.com/Ghigog/lol-theory">Ghigog/lol-theory <span class="repo-link__meta">&middot; React + Vite &middot; last commit 2 September 2026</span></a>
+
+        <h2>From champion to buy order</h2>
+        <div class="shot-pair">
+          <figure>
+            <img src="../assets/TheoryForge/champions.jpg" alt="The champion picker beside an empty item build and the shop" width="2880" height="1620" loading="lazy" style="height:auto">
+            <figcaption>Pick a champion, with the whole shop beside it.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/TheoryForge/build.jpg" alt="Jinx at level 18 with six items in the build and her stats down the left" width="2880" height="1620" loading="lazy" style="height:auto">
+            <figcaption>Jinx at level 18 with six items, and the stats they add up to.</figcaption>
+          </figure>
+        </div>
+        <div class="shot-pair">
+          <figure>
+            <img src="../assets/TheoryForge/runes.jpg" alt="The Runes and Shards window with a primary and a secondary path chosen" width="2880" height="1620" loading="lazy" style="height:auto">
+            <figcaption>Runes and shards, primary path and secondary.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/TheoryForge/abilities.jpg" alt="Jinx&rsquo;s abilities listed with their damage, Zap! opened to show its numbers" width="2880" height="1620" loading="lazy" style="height:auto">
+            <figcaption>What the build does to each ability, worked out in numbers.</figcaption>
+          </figure>
+        </div>
+        <figure style="margin:0 0 36px">
+          <img src="../assets/TheoryForge/buy-order.jpg" alt="The buy order as columns, from Components to First spike, Speed parts and Zeal, each with a level, a time and a gold cost" width="2880" height="1620" loading="lazy" style="width:100%;height:auto;display:block;border-radius:18px">
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">The buy order, step by step, with the level, time and gold for each.</figcaption>
+        </figure>
 
         <h2>Where the numbers come from</h2>
         <p style="margin-bottom:30px">Champion data comes from Meraki Analytics rather than Riot&rsquo;s Data Dragon, because Data Dragon stopped publishing ability damage coefficients. Items and images still come from Data Dragon, so they stay accurate to the patch. Level scaling uses Riot&rsquo;s own back-loaded growth formula &mdash; <code>base + growth &times; n &times; (0.7025 + 0.0175n)</code> &mdash; rather than a linear approximation.</p>

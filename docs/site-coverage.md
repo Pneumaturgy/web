@@ -143,9 +143,8 @@ anything.
 | --- | --- |
 | Quire | No image of any kind in the repository |
 | Seven Sages | Only original image on `mod/seven-sages` is a 128×32 title strip; everything else in the fork is Ship of Harkinian's |
-| Theory Forge | No logo, and a screenshot needs a machine that can reach the Meraki and Data Dragon CDNs |
 
-Those three stay plain text cards, which the design supports.
+Those two stay plain text cards, which the design supports.
 
 ## Corrections to this repo's own Quire write-up
 

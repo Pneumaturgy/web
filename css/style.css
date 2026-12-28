@@ -1304,6 +1304,10 @@ code {
   z-index: -1;
   background: linear-gradient(180deg, rgba(14, 10, 18, 0.78) 0%, rgba(14, 10, 18, 0.3) 30%, rgba(14, 10, 18, 0.3) 42%, rgba(14, 10, 18, 0.92) 100%);
 }
+/* Theory Forge's video is a dense interface, so it needs a darker veil behind the text. */
+.card[data-sheet="theoryforge"].has-video::before {
+  background: linear-gradient(180deg, rgba(14, 10, 18, 0.92) 0%, rgba(14, 10, 18, 0.8) 26%, rgba(14, 10, 18, 0.2) 44%, rgba(14, 10, 18, 0.88) 66%, rgba(14, 10, 18, 0.95) 100%);
+}
 .card.has-video .card__eyebrow { color: #F5C97A !important; text-shadow: 0 1px 8px rgba(14, 10, 18, 0.6); }
 .card.has-video .card__title { color: #FBFAF8; }
 .card.has-video .card__body { color: rgba(251, 250, 248, 0.8); }
