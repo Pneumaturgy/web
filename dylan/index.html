@@ -82,7 +82,7 @@
       </div>
     </button>
 
-    <button type="button" class="card card-logo card-logo--dark" data-sheet="fum">
+    <button type="button" class="card card-logo card-logo--dark card--h2" data-sheet="fum">
       <div class="card-logo__figure"><img src="../assets/FUM/FUMIcon.svg" alt="F-U-M"></div>
       <div class="card-logo__text">
         <div class="card__eyebrow" style="color:#FF2E4C">In development<span class="card__eyebrow-line">Last commit Dec 2026</span></div>
@@ -313,7 +313,7 @@
         <p style="margin-bottom:0">Juice has shipped on Android; iOS and desktop wait for the Android core to prove itself first. The Groq key is kept in encrypted storage on the phone, notes stay out of logs and the clipboard, and the APK is built by a manual Deploy workflow.</p>
       </article>
 
-      <article class="sheet-doc" data-doc="fum" data-share-image="../assets/flame.png">
+      <article class="sheet-doc" data-doc="fum" data-videos="../assets/FUM/video" data-share-image="../assets/FUM/home.jpg">
         <div class="sheet-doc__eyebrow" style="color:#FF2E4C">Personal &middot; in development &middot; last commit December 2026</div>
         <h1>F-U-M</h1>
         <p class="sheet-doc__lede">A job-search agent built for one person: it finds postings on Greenhouse and Lever, drafts a cover letter and the application&rsquo;s answers, and never submits anything you have not approved.</p>
@@ -321,6 +321,11 @@
 
         <h2>Revolution and Analog</h2>
         <p style="margin-bottom:30px">Two ideas shape how it looks, sounds and behaves. Revolution: a black wall with stencil spray-paint headings &mdash; the employee holds the power. Analog: paper, pencil and rubber stamps for anything you approve &mdash; these are tools that are yours. Every sound is synthesised with Web Audio, no audio files: a paper rustle for navigation, a pencil scratch while typing, a low thud when a stamp lands, a spray-can hiss for the one primary action on a screen.</p>
+
+        <figure style="margin:0 0 36px">
+          <img src="../assets/FUM/home.jpg" alt="The F-U-M home screen: a red stencil title on black above four paper cards, Profile, Jobs, Queue and Needs You" width="1920" height="1080" loading="lazy" style="width:100%;height:auto;display:block;border-radius:18px">
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">Home: stencil on a black wall, and paper for everything you act on.</figcaption>
+        </figure>
 
         <h2>Four rules it will not break</h2>
         <div class="feature-grid" style="margin-bottom:30px">
@@ -330,8 +335,32 @@
           <div class="feature-card"><div class="feature-card__title">Personal data is encrypted at rest</div><p>The profile and anything else that identifies you is encrypted in the database, not just in transit.</p></div>
         </div>
 
+        <figure style="margin:0 0 30px">
+          <video src="../assets/FUM/video/Your%20Stamp.mp4" poster="../assets/FUM/video/Your%20Stamp.jpg" aria-label="A cover letter is approved and an Approved stamp lands on it" controls muted playsinline preload="none" style="width:100%;aspect-ratio:16/9;border-radius:20px;display:block;background:#16120F"></video>
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">Submit stays grey until your stamp lands.</figcaption>
+        </figure>
+        <div class="shot-pair">
+          <figure>
+            <img src="../assets/FUM/review.jpg" alt="An application for Backend Engineer at Tidemark Energy, marked Awaiting You, with its drafted cover letter on ruled paper" width="1920" height="1080" loading="lazy" style="height:auto">
+            <figcaption>A drafted letter, waiting for you to read it.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/FUM/needs-you.jpg" alt="Three yellow notes headed Needs Your Touch, each with a question and a Resolve button" width="1920" height="1080" loading="lazy" style="height:auto">
+            <figcaption>The questions it won&rsquo;t guess at, pinned up for you.</figcaption>
+          </figure>
+        </div>
+
         <h2>From your CV to a short list</h2>
         <p style="margin-bottom:30px">The search form is gone. F-U-M reads your CV for the titles you hold and the countries you have worked in, and one Find jobs button searches job sites from that. Each posting is checked for whether you can actually apply from where you are allowed to work, and the ones you can&rsquo;t are stamped, faded and sunk to the bottom. What is left is scored on how well your skills and experience fit what the job asks for, with a pay estimate, the work mode, and a Remote only box.</p>
+
+        <figure style="margin:0 0 30px">
+          <video src="../assets/FUM/video/Fit%20or%20Pay.mp4" poster="../assets/FUM/video/Fit%20or%20Pay.jpg" aria-label="A slider moves from Likely to hire me to Pays the highest and the job list reorders" controls muted playsinline preload="none" style="width:100%;aspect-ratio:16/9;border-radius:20px;display:block;background:#16120F"></video>
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">One slider sets the order: jobs that fit you, or jobs that pay.</figcaption>
+        </figure>
+        <figure style="margin:0 0 36px">
+          <img src="../assets/FUM/jobs.jpg" alt="Job postings on paper cards under the slider, each with a fit score, pay, missing skills and a Right to Work stamp" width="1920" height="1080" loading="lazy" style="width:100%;height:auto;display:block;border-radius:18px">
+          <figcaption style="font:400 13px/1.6 var(--font-body);color:var(--ink-4);margin-top:10px">Each posting shows how well you fit, what it pays and which skills you&rsquo;re missing.</figcaption>
+        </figure>
 
         <h2>A CV editor with a typewriter</h2>
         <p style="margin-bottom:30px">Your CV is now a document F-U-M keeps, encrypted, and you can import one, edit it on its own page and download it as a PDF named after you. Saving it updates your profile. The editor types like a typewriter: the page feeds from a platen, letters strike and keys tick.</p>

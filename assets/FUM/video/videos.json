@@ -1,0 +1,59 @@
+{
+  "card": "FUM.mp4",
+  "videos": [
+    {
+      "key": "FUM",
+      "title": "FUM",
+      "cuts": [
+        {
+          "src": "FUM (1).mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "FUM (1).jpg"
+        },
+        {
+          "src": "FUM (2).mp4",
+          "width": 1350,
+          "height": 1080,
+          "poster": "FUM (2).jpg"
+        },
+        {
+          "src": "FUM (3).mp4",
+          "width": 1080,
+          "height": 1920,
+          "poster": "FUM (3).jpg"
+        },
+        {
+          "src": "FUM.mp4",
+          "width": 1080,
+          "height": 1080,
+          "poster": "FUM.jpg"
+        }
+      ]
+    },
+    {
+      "key": "Fit or Pay",
+      "title": "Fit or Pay",
+      "cuts": [
+        {
+          "src": "Fit or Pay.mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Fit or Pay.jpg"
+        }
+      ]
+    },
+    {
+      "key": "Your Stamp",
+      "title": "Your Stamp",
+      "cuts": [
+        {
+          "src": "Your Stamp.mp4",
+          "width": 1920,
+          "height": 1080,
+          "poster": "Your Stamp.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1323,6 +1323,13 @@ code {
 .card[data-sheet="mollusk"] .card__video { height: auto; aspect-ratio: 16 / 9; }
 .card[data-sheet="mollusk"].has-video .card-logo__figure { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
 .card[data-sheet="mollusk"].has-video .card-logo__figure img { display: none; }
+/* F-U-M's square promo works the same way: the whole square on top, the words below.
+   The max-height keeps it clear of the words where the columns run wide. */
+.card[data-sheet="fum"].has-video { background: #0A090B; }
+.card[data-sheet="fum"].has-video::before { content: none; }
+.card[data-sheet="fum"] .card__video { height: auto; aspect-ratio: 1; max-height: calc(100% - 184px); }
+.card[data-sheet="fum"].has-video .card-logo__figure { flex: 0 1 auto; min-height: 0; padding: 0; aspect-ratio: 1; }
+.card[data-sheet="fum"].has-video .card-logo__figure img { display: none; }
 
 .sheet-media { margin: 0 0 34px; }
 .sheet-media video {
