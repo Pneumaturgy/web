@@ -307,7 +307,10 @@
     if (currentKey === key && !overlay.hidden) showSheetVideos(doc);
   });
 
-  const initialKey = location.hash.replace('#', '');
+  // Projects folded into another one: old links open the sheet they moved to.
+  const movedSheets = { navi: 'mollusk' };
+  const hashKey = location.hash.replace('#', '');
+  const initialKey = movedSheets[hashKey] || hashKey;
   if (initialKey && docFor(initialKey)) {
     openSheet(initialKey, { pushHash: false });
   }

@@ -51,5 +51,5 @@ prerequisites.
 ## In use
 
 411 commits between 21 September and 2 October 2026. The Formic agent
-workflow is in [Navi](navi.md)'s and [Orison](orison.md)'s repositories, and
-in Formic's own.
+workflow is in [Orison](orison.md)'s repository, in that of Navi (since
+folded into [Mollusk](mollusk.md)), and in Formic's own.

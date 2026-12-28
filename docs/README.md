@@ -27,7 +27,7 @@ See the [project index](projects/README.md).
 | Studio, design docs | [Geomancy](projects/geomancy.md) · [Shryn](projects/shryn.md) · [SciWars: Apocalypse](projects/sciwars-apocalypse.md) |
 | Stories | [Por Nada — the story](projects/por-nada-story.md) · [Nico's Story Proposal](projects/nicos-story-proposal.md) · [Rapha's Story](projects/raphas-story.md) |
 | Sketches | [LifeTracker](projects/lifetracker.md) · [Ratchet & Clank Cleaner](projects/ratchet-and-clank-cleaner.md) |
-| Personal | [Quire](projects/quire.md) · [Vapor Music](projects/vapor-music.md) · [Seven Sages](projects/seven-sages.md) · [Lytra](projects/lytra.md) · [Mollusk](projects/mollusk.md) · [Navi](projects/navi.md) · [Orison](projects/orison.md) · [Theory Forge](projects/theory-forge.md) · [Formic](projects/formic.md) |
+| Personal | [Quire](projects/quire.md) · [Vapor Music](projects/vapor-music.md) · [Seven Sages](projects/seven-sages.md) · [Lytra](projects/lytra.md) · [Mollusk](projects/mollusk.md) · [Orison](projects/orison.md) · [Theory Forge](projects/theory-forge.md) · [Formic](projects/formic.md) |
 
 ## Handbook
 
@@ -42,7 +42,7 @@ The studio's design docs and manifesto come from
 `design-handoff/project/notion_dump.txt` (and the Notion export zip beside
 it). Everything with a repository — [Trinks](projects/trinks.md), the "where
 it is now" section of [Por Nada](projects/por-nada.md), and all
-nine personal projects — was written from the code instead, because Notion
+eight personal projects — was written from the code instead, because Notion
 has nothing on any of it. Notion artefacts have been removed — base64
 icon blobs, LaTeX-styled headings, internal page URLs — and headings
 normalised. Wording is otherwise the author's, typos included: these are
